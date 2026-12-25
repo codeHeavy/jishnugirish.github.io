@@ -52,7 +52,7 @@ img {
   background-image: url("../assets/images/hero-bg.png");
   background-repeat: no-repeat;
   background-position: left bottom;
-  background-size: cover;
+  background-size: auto 100%;
   pointer-events: none;
 }
 
@@ -667,7 +667,8 @@ img {
 /* Responsive */
 @media (max-width: 960px) {
   .page-bg {
-    background-position: 20% bottom;
+    background-position: 18% bottom;
+    background-size: auto 100%;
   }
 
   .page-bg::after {
