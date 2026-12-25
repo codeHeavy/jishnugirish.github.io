@@ -6,19 +6,30 @@
   <title>Page Not Found | Jishnu Girish</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Open+Sans:wght@400;600&family=Raleway:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 </head>
-<body class="page-project">
-  <div class="page-bg" aria-hidden="true"></div>
-  <div class="site-shell">
-    <main class="project-stage">
-      <div class="not-found">
-        <h1>404</h1>
-        <p>The page you are looking for does not exist.</p>
-        <a class="btn" href="index.html">Back Home</a>
-      </div>
-    </main>
-  </div>
+<body class="page-dim">
+  <div class="site-bg" aria-hidden="true"></div>
+  <header class="navbar">
+    <div class="container navbar__inner">
+      <a class="brand" href="index.html">
+        <span class="brand__mark">JG</span>
+        <span>Jishnu Girish</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container not-found">
+    <p class="kicker" style="justify-content: center;">Error 404</p>
+    <h1>Page Not Found</h1>
+    <p>The page you are looking for does not exist.</p>
+    <a class="btn btn--primary" href="index.html">Back Home &#8594;</a>
+  </main>
 </body>
 </html>

@@ -7,10 +7,10 @@ Standalone static rebuild of the Wix portfolio, ready for GitHub Pages with no b
 - `index.html` — Home hero, resume link, and social links
 - `projects.html` — Responsive gallery of all 12 projects
 - `project.html?id=<slug>` — Project detail slideshow with keyboard navigation and prev/next links
-- `contact.html` — Contact form (`mailto:` fallback by default, optional Formspree support) and one-click email copy
+- `contact.html` — Direct contact details, one-click email copy, resume, and social links
 - `css/styles.css` — Shared responsive styles
 - `js/projects.js` — Site configuration and all project entries
-- `js/main.js` — Gallery, slideshow, and contact form logic
+- `js/main.js` — Gallery, filter pills, slideshow, lightbox, and copy-email logic
 - `assets/images/` — Local copies of all portfolio artwork and screenshots
 - `assets/docs/Jishnu_Girish_Resume.pdf` — Local copy of resume PDF
 
@@ -24,5 +24,4 @@ Standalone static rebuild of the Wix portfolio, ready for GitHub Pages with no b
 ## Customization
 
 - Edit `js/projects.js` to add/update projects, links, or contact info.
-- To make the contact form send emails directly without opening a mail app, create a free [Formspree](https://formspree.io/) form and paste the endpoint URL into `SITE_CONFIG.formEndpoint` in `js/projects.js`.
 - Replace `assets/docs/Jishnu_Girish_Resume.pdf` whenever you update your resume.
